@@ -55,13 +55,13 @@ To run the service we use these companies, who handle information only to provid
 
 ## How long it is kept
 
-The school keeps its academic and fee records for as long as the law requires, and for a few years after a pupil graduates or leaves. Former pupils often ask for transcripts years later, and the school must keep its financial records. If you ask for your account to be deleted, your login and contact details are removed, but the school's records stay for this period.
+The school keeps its academic and fee records for as long as the law requires, and for a few years after a pupil graduates or leaves. Former pupils often ask for transcripts years later, and the school must keep its financial records. If you ask for your account to be deleted, the school decides with you what can be removed. Grades, fee records and other school records stay for this period.
 
 ## Your choices and rights
 
 Under the Ghana Data Protection Act, 2012 (Act 843) you can ask the school to show you the information it holds about you, to correct it, and in some cases to remove it. Ask your school, or write to hello@bevingh.com.
 
-You can ask for your account to be deleted from inside the app, under **More > Delete account**. The request goes to your school's administrator. The school may need to keep grades and fee records even after your account is closed.
+You can ask for your account to be deleted from inside the app, under **More > Delete account**. The request goes to your school's administrator, who checks that it is you and then carries it out. This is done by the school and is not instant. The school may need to keep grades and fee records even after your account is closed.
 
 ## Children
 
